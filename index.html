@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bật Tiếng | Học tiếng Anh bằng những cuộc trò chuyện thật</title>
+    <meta
+      name="description"
+      content="Bật Tiếng giúp bạn học từ vựng, luyện nghe, luyện nói và làm bài tập tương tác qua những cuộc trò chuyện ngắn mỗi ngày. Đăng nhập bằng Google để bắt đầu."
+    />
+    <meta name="theme-color" content="#f6faff" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#main" aria-label="Bật Tiếng, về đầu trang">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" focusable="false">
+              <path d="M14 22a12 12 0 0 1 12-12h12a12 12 0 0 1 12 12v8a12 12 0 0 1-12 12H30l-9 9v-9a12 12 0 0 1-7-11z" fill="#FFFDF7" />
+              <rect x="22" y="27" width="5" height="10" rx="2.5" fill="#FFD447" />
+              <rect x="30" y="21" width="5" height="22" rx="2.5" fill="#2F5CFF" />
+              <rect x="38" y="25" width="5" height="14" rx="2.5" fill="#FF7E61" />
+            </svg>
+          </span>
+          <span class="brand__name">Bật Tiếng</span>
+        </a>
+
+        <nav aria-label="Điều hướng chính">
+          <ul class="nav-links">
+            <li><a href="#features">Tính năng</a></li>
+            <li><a href="#how-it-works">Cách học</a></li>
+            <li><a href="#start">Bắt đầu</a></li>
+          </ul>
+        </nav>
+
+        <div class="auth-area">
+          <button class="btn-google" type="button" data-auth-trigger data-auth-login>
+            <svg class="google-g" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z" />
+              <path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z" />
+              <path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.6 39.6 16.2 44 24 44z" />
+              <path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.2 4.2-4.1 5.6l6.2 5.2C37.1 39.5 44 34.5 44 24c0-1.3-.1-2.4-.4-3.5z" />
+            </svg>
+            <span>Login with Google</span>
+          </button>
+
+          <div class="user-chip" data-auth-signed-in hidden>
+            <span class="user-chip__avatar" data-user-avatar aria-hidden="true"></span>
+            <span class="user-chip__name" data-user-name></span>
+            <button class="user-chip__signout" type="button" data-sign-out>Đăng xuất</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <h1 class="hero__title" id="hero-title">
+              <span>Nói tiếng Anh</span>
+              <span>mà không ngại</span>
+              <span>mở lời.</span>
+            </h1>
+            <p class="hero__lead">
+              Bật Tiếng biến những cuộc trò chuyện hằng ngày thành bài học: từ vựng có ngữ cảnh, luyện nghe sát
+              đời thực, luyện nói bằng giọng của chính bạn và bài tập tương tác ngắn gọn.
+            </p>
+
+            <div class="hero__actions">
+              <button class="cta-button" type="button" data-auth-trigger>
+                <span class="cta-button__icon" aria-hidden="true">
+                  <svg class="google-g" viewBox="0 0 48 48" focusable="false">
+                    <path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z" />
+                    <path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z" />
+                    <path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.6 39.6 16.2 44 24 44z" />
+                    <path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.2 4.2-4.1 5.6l6.2 5.2C37.1 39.5 44 34.5 44 24c0-1.3-.1-2.4-.4-3.5z" />
+                  </svg>
+                </span>
+                <span class="cta-button__label">Bắt đầu hành trình chinh phục tiếng Anh ngay hôm nay!</span>
+              </button>
+              <a class="text-link" href="#features">Xem bốn kỹ năng bạn sẽ luyện</a>
+            </div>
+
+            <p class="hero__note" id="signin-note">Đăng nhập bằng Google, không cần tạo thêm mật khẩu.</p>
+          </div>
+
+          <div class="hero__art">
+            <svg
+              class="hero-svg"
+              viewBox="0 0 640 600"
+              role="img"
+              aria-labelledby="hero-art-title hero-art-desc"
+            >
+              <title id="hero-art-title">Bạn học viên đội tai nghe đang cầm sách tiếng Anh</title>
+              <desc id="hero-art-desc">
+                Minh họa một bạn trẻ đội tai nghe vàng, cầm cuốn sách mở. Xung quanh bạn là hai bong bóng hội
+                thoại “Hello!” và “Let’s talk!”, một thẻ từ vựng “curious” và chồng sách nhiều màu.
+              </desc>
+
+              <!-- backdrop -->
+              <circle cx="330" cy="326" r="224" fill="#DCEBFF" />
+              <path
+                d="M98 332 C86 208 162 112 284 92"
+                fill="none"
+                stroke="#2F5CFF"
+                stroke-width="4"
+                stroke-linecap="round"
+                stroke-dasharray="1 14"
+                opacity="0.4"
+              />
+              <ellipse cx="330" cy="548" rx="236" ry="36" fill="#8FE3CF" />
+              <circle cx="112" cy="190" r="9" fill="#FFD447" />
+              <circle cx="556" cy="314" r="12" fill="#FF7E61" />
+              <path d="M86 238l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#FFD447" />
+              <path d="M544 250l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#2F5CFF" opacity="0.55" />
+
+              <!-- stack of books -->
+              <g class="art-float art-float--books">
+                <g transform="rotate(5 545 492)">
+                  <rect x="482" y="482" width="128" height="28" rx="9" fill="#FF7E61" />
+                  <rect x="494" y="487" width="104" height="7" rx="3.5" fill="#FFFDF7" />
+                  <rect x="490" y="456" width="112" height="26" rx="9" fill="#FFD447" />
+                  <rect x="502" y="461" width="88" height="6" rx="3" fill="#FFFDF7" />
+                  <rect x="498" y="432" width="96" height="24" rx="8" fill="#2F5CFF" />
+                  <rect x="510" y="437" width="72" height="6" rx="3" fill="#DCEBFF" />
+                </g>
+              </g>
+
+              <!-- character -->
+              <g class="art-float art-float--character">
+                <rect x="298" y="290" width="44" height="74" rx="20" fill="#F2AE84" />
+                <path d="M238 522 C230 430 252 358 320 352 C388 358 410 430 402 522 Z" fill="#2F5CFF" />
+                <path d="M284 348 C292 376 348 376 356 348 C340 338 300 338 284 348 Z" fill="#2448C7" />
+
+                <!-- arms -->
+                <path
+                  d="M252 384 C214 398 196 440 222 472"
+                  fill="none"
+                  stroke="#2F5CFF"
+                  stroke-width="46"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M388 384 C426 398 444 440 418 472"
+                  fill="none"
+                  stroke="#2F5CFF"
+                  stroke-width="46"
+                  stroke-linecap="round"
+                />
+
+                <!-- head -->
+                <circle cx="236" cy="238" r="15" fill="#F7BC92" />
+                <circle cx="404" cy="238" r="15" fill="#F7BC92" />
+                <ellipse cx="320" cy="230" rx="82" ry="90" fill="#F7BC92" />
+                <path
+                  d="M238 224 C226 150 272 108 322 108 C372 108 414 150 402 228 C392 200 378 184 354 176 C340 196 302 202 276 192 C260 202 248 214 238 224 Z"
+                  fill="#1D2848"
+                />
+                <path
+                  d="M286 146 C312 128 350 130 376 152"
+                  fill="none"
+                  stroke="#33446F"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                  opacity="0.65"
+                />
+
+                <!-- face -->
+                <path d="M282 209 Q293 202 304 207" fill="none" stroke="#1D2848" stroke-width="5" stroke-linecap="round" />
+                <path d="M336 207 Q347 202 358 209" fill="none" stroke="#1D2848" stroke-width="5" stroke-linecap="round" />
+                <ellipse cx="293" cy="231" rx="7" ry="10" fill="#1D2848" />
+                <circle cx="295" cy="228" r="2.5" fill="#FFFDF7" />
+                <ellipse cx="347" cy="231" rx="7" ry="10" fill="#1D2848" />
+                <circle cx="349" cy="228" r="2.5" fill="#FFFDF7" />
+                <ellipse cx="268" cy="258" rx="13" ry="8" fill="#FF7E61" opacity="0.5" />
+                <ellipse cx="372" cy="258" rx="13" ry="8" fill="#FF7E61" opacity="0.5" />
+                <path d="M320 240 Q314 254 323 257" fill="none" stroke="#D48A62" stroke-width="4" stroke-linecap="round" />
+                <path d="M298 277 Q320 298 342 277" fill="none" stroke="#1D2848" stroke-width="5" stroke-linecap="round" />
+
+                <!-- headphones and microphone -->
+                <path
+                  d="M240 230 C240 112 400 112 400 230"
+                  fill="none"
+                  stroke="#FFD447"
+                  stroke-width="18"
+                  stroke-linecap="round"
+                />
+                <rect x="212" y="220" width="46" height="64" rx="22" fill="#FF7E61" />
+                <rect x="222" y="234" width="24" height="36" rx="12" fill="#FFD447" />
+                <rect x="382" y="220" width="46" height="64" rx="22" fill="#FF7E61" />
+                <rect x="394" y="234" width="24" height="36" rx="12" fill="#FFD447" />
+                <path
+                  d="M404 284 C396 298 382 306 366 306"
+                  fill="none"
+                  stroke="#1D2848"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                />
+                <circle cx="362" cy="306" r="9" fill="#1D2848" />
+                <circle cx="362" cy="306" r="4" fill="#8FE3CF" />
+
+                <!-- open book -->
+                <path
+                  d="M320 420 L200 408 L194 502 L320 518 L446 502 L440 408 Z"
+                  fill="#8FE3CF"
+                  stroke="#1D2848"
+                  stroke-width="4"
+                  stroke-linejoin="round"
+                />
+                <path d="M320 426 L212 414 L207 486 L320 500 Z" fill="#FFFDF7" />
+                <path d="M320 426 L428 414 L433 486 L320 500 Z" fill="#FFFDF7" />
+                <path d="M238 438 L300 444 M236 456 L300 462 M234 474 L300 480" fill="none" stroke="#B9C8E6" stroke-width="5" stroke-linecap="round" />
+                <path d="M340 444 L402 438 M340 462 L404 456 M340 480 L406 474" fill="none" stroke="#B9C8E6" stroke-width="5" stroke-linecap="round" />
+                <path d="M320 426 L320 500" stroke="#D8E3F7" stroke-width="4" />
+                <circle cx="210" cy="470" r="18" fill="#F7BC92" />
+                <circle cx="430" cy="470" r="18" fill="#F7BC92" />
+              </g>
+
+              <!-- speech bubble: hello -->
+              <g class="art-float art-float--bubble-a">
+                <g transform="rotate(-5 135 116)">
+                  <path
+                    d="M56 62 H214 A34 34 0 0 1 248 96 V128 A34 34 0 0 1 214 162 H212 L216 190 L170 162 H56 A34 34 0 0 1 22 128 V96 A34 34 0 0 1 56 62 Z"
+                    fill="#FFFDF7"
+                    stroke="#1D2848"
+                    stroke-width="4"
+                    stroke-linejoin="round"
+                  />
+                  <text
+                    x="135"
+                    y="126"
+                    text-anchor="middle"
+                    font-family="'Baloo 2', 'Be Vietnam Pro', sans-serif"
+                    font-weight="800"
+                    font-size="40"
+                    fill="#1D2848"
+                  >
+                    Hello!
+                  </text>
+                </g>
+              </g>
+
+              <!-- speech bubble: let's talk -->
+              <g class="art-float art-float--bubble-b">
+                <g transform="rotate(5 522 120)">
+                  <path
+                    d="M446 76 H598 A32 32 0 0 1 630 108 V132 A32 32 0 0 1 598 164 H500 L486 190 L468 164 H446 A32 32 0 0 1 414 132 V108 A32 32 0 0 1 446 76 Z"
+                    fill="#FFD447"
+                    stroke="#1D2848"
+                    stroke-width="4"
+                    stroke-linejoin="round"
+                  />
+                  <text
+                    x="522"
+                    y="133"
+                    text-anchor="middle"
+                    font-family="'Baloo 2', 'Be Vietnam Pro', sans-serif"
+                    font-weight="800"
+                    font-size="32"
+                    fill="#1D2848"
+                  >
+                    Let's talk!
+                  </text>
+                </g>
+              </g>
+
+              <!-- vocabulary card -->
+              <g class="art-float art-float--word">
+                <g transform="rotate(-6 112 368)">
+                  <rect x="18" y="312" width="188" height="116" rx="20" fill="#FFFDF7" stroke="#1D2848" stroke-width="4" />
+                  <rect x="18" y="332" width="10" height="76" rx="5" fill="#FFD447" />
+                  <text x="44" y="350" font-family="'Baloo 2', 'Be Vietnam Pro', sans-serif" font-weight="700" font-size="30" fill="#1D2848">curious</text>
+                  <text x="44" y="375" font-family="'Be Vietnam Pro', sans-serif" font-weight="500" font-size="15" fill="#2F5CFF">/ˈkjʊəriəs/</text>
+                  <text x="44" y="404" font-family="'Be Vietnam Pro', sans-serif" font-weight="600" font-size="17" fill="#42536F">tò mò</text>
+                </g>
+              </g>
+            </svg>
+
+            <button
+              class="phrase-player"
+              type="button"
+              data-speak="Hello! Nice to meet you."
+              aria-label="Nghe phát âm câu mẫu: Hello! Nice to meet you."
+            >
+              <span class="phrase-player__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" />
+                  <path d="M16 8.5a5 5 0 0 1 0 7M18.7 5.8a9 9 0 0 1 0 12.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="phrase-player__text">
+                <span class="phrase-player__label">Nghe thử</span>
+                <span class="phrase-player__phrase">Hello! Nice to meet you.</span>
+              </span>
+              <span class="sound-bars" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="features" aria-labelledby="features-title">
+        <div class="container">
+          <div class="section-head section-head--split">
+            <h2 id="features-title">Bốn kỹ năng, một cuộc trò chuyện.</h2>
+            <p>
+              Bạn không học rời rạc. Từ vựng vừa học xuất hiện ngay trong bài nghe, câu bạn vừa nói được dùng
+              lại trong bài tập. Cứ thế, tiếng Anh dần thành phản xạ tự nhiên.
+            </p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature feature--vocab">
+              <div class="feature__copy">
+                <h3>Từ vựng</h3>
+                <p>
+                  Học từ theo cụm, có phát âm, nghĩa và ví dụ nằm trong ngữ cảnh. Gặp lại đúng lúc bạn sắp quên.
+                </p>
+              </div>
+              <div class="flashcards" aria-hidden="true">
+                <div class="flashcard flashcard--back-one"></div>
+                <div class="flashcard flashcard--back-two"></div>
+                <div class="flashcard flashcard--front">
+                  <span class="flashcard__word">curious</span>
+                  <span class="flashcard__ipa">/ˈkjʊəriəs/</span>
+                  <span class="flashcard__meaning">tò mò</span>
+                  <span class="flashcard__example">I'm curious about how it works.</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="feature feature--listen">
+              <div class="feature__copy">
+                <h3>Luyện nghe</h3>
+                <p>
+                  Nghe hội thoại ngắn, chỉnh tốc độ và bật phụ đề khi cần. Mỗi bài chỉ tập trung vào vài từ khóa
+                  quan trọng.
+                </p>
+              </div>
+              <div class="listen-visual">
+                <div class="listen-wave" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span><span></span>
+                  <span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="audio-demo" data-audio-demo>
+                  <button
+                    class="audio-demo__play"
+                    type="button"
+                    data-speak="Where is the train station?"
+                    aria-label="Nghe phát âm câu mẫu: Where is the train station?"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M8 5.5v13l11-6.5-11-6.5z" fill="currentColor" />
+                    </svg>
+                  </button>
+                  <div class="audio-demo__body">
+                    <span class="audio-demo__phrase">Where is the train station?</span>
+                    <span class="audio-demo__translation">Nhà ga nằm ở đâu?</span>
+                  </div>
+                  <span class="sound-bars" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                  </span>
+                </div>
+              </div>
+            </article>
+
+            <article class="feature feature--speak">
+              <div class="feature__copy">
+                <h3>Luyện nói</h3>
+                <p>
+                  Ghi âm và nghe lại giọng mình, nhận gợi ý về phát âm và nhịp nói. Không phán xét, chỉ chỉnh dần.
+                </p>
+              </div>
+              <div class="speak-demo" aria-hidden="true">
+                <span class="speak-demo__mic">
+                  <svg viewBox="0 0 24 24" focusable="false">
+                    <rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor" />
+                    <path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M8.5 21h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div class="speak-demo__dialogue">
+                  <span class="speak-demo__said">“I think this is interesting.”</span>
+                  <span class="speak-demo__tip">Âm /θ/ đã rõ hơn rồi!</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="feature feature--exercise">
+              <div class="feature__copy">
+                <h3>Bài tập tương tác</h3>
+                <p>
+                  Điền câu, ghép cặp, chọn đáp án đúng. Làm nhanh, sửa ngay và hiểu vì sao mình sai.
+                </p>
+              </div>
+              <div class="quiz" data-quiz>
+                <p class="quiz__question" id="quiz-question">She ___ to school every day.</p>
+                <div class="quiz__options" role="group" aria-labelledby="quiz-question">
+                  <button class="quiz__option" type="button" data-correct="false">go</button>
+                  <button class="quiz__option" type="button" data-correct="true">goes</button>
+                  <button class="quiz__option" type="button" data-correct="false">going</button>
+                </div>
+                <p class="quiz__feedback" data-quiz-feedback role="status" aria-live="polite"></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="how" id="how-it-works" aria-labelledby="how-title">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="how-title">Một buổi học 15 phút, đủ để bạn mở lời.</h2>
+            <p>
+              Không cần học thuộc cả một chương. Mỗi ngày một cuộc trò chuyện nhỏ, rồi để tiếng Anh lớn dần.
+            </p>
+          </div>
+
+          <ol class="steps">
+            <li class="step">
+              <span class="step__number" aria-hidden="true">1</span>
+              <h3>Chọn chủ đề</h3>
+              <p>Chọn một tình huống bạn thật sự gặp: gọi món, hỏi đường, giới thiệu bản thân hay chuẩn bị phỏng vấn.</p>
+            </li>
+            <li class="step">
+              <span class="step__number" aria-hidden="true">2</span>
+              <h3>Học rồi nói ngay</h3>
+              <p>Làm quen vài từ mới, nghe câu mẫu, rồi nhại lại thành tiếng. Sai cũng không sao, cứ nói trọn câu.</p>
+            </li>
+            <li class="step">
+              <span class="step__number" aria-hidden="true">3</span>
+              <h3>Nhận gợi ý và thử lại</h3>
+              <p>Xem gợi ý ngắn về phát âm, dùng từ, rồi thử lại trong một cuộc trò chuyện khác vào ngày mai.</p>
+            </li>
+          </ol>
+
+          <p class="how__quote">“Không cần giỏi mới dám nói. Cứ nói, rồi sẽ giỏi.”</p>
+        </div>
+      </section>
+
+      <section class="start" id="start" aria-labelledby="start-title">
+        <div class="container start__inner">
+          <div class="start__copy">
+            <h2 id="start-title">Buổi trò chuyện đầu tiên đang chờ bạn.</h2>
+            <p>Đăng nhập bằng Google chỉ mất vài giây. Sau đó, bạn có thể bắt đầu với chủ đề mình thích.</p>
+          </div>
+          <button class="cta-button cta-button--sun start__cta" type="button" data-auth-trigger>
+            <span class="cta-button__icon" aria-hidden="true">
+              <svg class="google-g" viewBox="0 0 48 48" focusable="false">
+                <path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z" />
+                <path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34.1 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z" />
+                <path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.6 39.6 16.2 44 24 44z" />
+                <path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.2 4.2-4.1 5.6l6.2 5.2C37.1 39.5 44 34.5 44 24c0-1.3-.1-2.4-.4-3.5z" />
+              </svg>
+            </span>
+            <span class="cta-button__label">Bắt đầu hành trình chinh phục tiếng Anh ngay hôm nay!</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" focusable="false">
+              <path d="M14 22a12 12 0 0 1 12-12h12a12 12 0 0 1 12 12v8a12 12 0 0 1-12 12H30l-9 9v-9a12 12 0 0 1-7-11z" fill="#FFFDF7" />
+              <rect x="22" y="27" width="5" height="10" rx="2.5" fill="#FFD447" />
+              <rect x="30" y="21" width="5" height="22" rx="2.5" fill="#2F5CFF" />
+              <rect x="38" y="25" width="5" height="14" rx="2.5" fill="#FF7E61" />
+            </svg>
+          </span>
+          <span class="brand__name">Bật Tiếng</span>
+        </div>
+        <p class="footer__tagline">Tiếng Anh qua những cuộc trò chuyện thật.</p>
+        <nav aria-label="Điều hướng chân trang">
+          <ul class="footer__links">
+            <li><a href="#features">Tính năng</a></li>
+            <li><a href="#how-it-works">Cách học</a></li>
+            <li><a href="#start">Bắt đầu</a></li>
+          </ul>
+        </nav>
+        <p class="footer__copy">© 2026 Bật Tiếng. Học mỗi ngày, nói tự tin.</p>
+      </div>
+    </footer>
+
+    <div class="toast" data-toast role="status" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>

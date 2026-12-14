@@ -1,0 +1,50 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+.vite/
+coverage/
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Environment & local configuration
+.env
+.env.*
+!.env.example
+.envrc
+*.local
+
+# Secret keys, certificates & credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secret
+*.secrets
+serviceAccount*.json
+service-account*.json
+firebase-adminsdk*.json
+
+# Markdown files
+*.md
+*.markdown
+
+# Microsoft Word & Office temporary files
+*.doc
+*.docx
+*.docm
+*.dot
+*.dotx
+*.dotm
+*.rtf
+~$*
+
+# Logs & Firebase cache
+*.log
+.firebase/
